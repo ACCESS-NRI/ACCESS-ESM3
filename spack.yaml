@@ -38,11 +38,13 @@ spack:
       - ukca_ref="AM3-2026.08.000"
       - platform_config_dir="nci-x86-oneapi"
       - +cable
+      - fcflags_overrides="-march=sapphirerapids -mtune=sapphirerapids"
 
     cable:
       require:
       - '@2026.07.000'
       - library=access3
+      - fflags="-march=sapphirerapids -mtune=sapphirerapids"
     access-cice:
       require:
       - '@git.b004541b23ad09b4c084f004f153a56db0dad0dc=stable'
@@ -107,7 +109,7 @@ spack:
       - cppflags="-DMAXFIELDMETHODS_=600"
     openmpi:
       require:
-      - '@5.0.8'
+      - '@4.1.7'
     fortranxml:
       require:
       - '@4.1.2'
@@ -139,5 +141,5 @@ spack:
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
-      commit: e3739b05205b5684314d6d3663a448fbbb79e4a3
+      tag: 2026.12.000
       destination: $env/package-repos/access-spack-packages
