@@ -21,7 +21,7 @@ spack:
     # Main Dependencies
     access3:
       require:
-      - '@git.3e6344af27161cc39e9b8cd4677d4c967289cb05=stable'
+      - '@git.8e97b714f050df56e702c023cc7c5cc11c28761d=stable'
       - configurations=MOM6-CICE6-UM13
       - fflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
       - cflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
@@ -42,7 +42,7 @@ spack:
 
     cable:
       require:
-      - '@2026.07.000'
+      - '@git.61fd7f1f18341b0af83882836833708ddd6234a3=2026.07.000'
       - library=access3
       - fflags="-march=sapphirerapids -mtune=sapphirerapids"
     access-cice:
