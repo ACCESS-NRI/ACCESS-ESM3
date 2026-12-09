@@ -29,7 +29,7 @@ spack:
     um:
       require:
       - '@13.8'
-      - um_ref="ed9f0259ab5f6c128820ec4f4c7c457e3414c65c"
+      - um_ref="29a090da6144ea6b6040ab61fd57985590e6975c"
       - model="vn13p8-am"
       - casim_ref="um13.8"
       - jules_ref="AM3-dev"
@@ -109,7 +109,7 @@ spack:
       - cppflags="-DMAXFIELDMETHODS_=600"
     openmpi:
       require:
-      - '@4.1.7'
+      - '@5.0.8'
     fortranxml:
       require:
       - '@4.1.2'
@@ -141,5 +141,5 @@ spack:
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
-      tag: 2026.12.000
+      commit:  c95819d8404c669d046fd3f1ffd91bb26106074a
       destination: $env/package-repos/access-spack-packages
