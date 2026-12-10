@@ -32,7 +32,7 @@ spack:
       - um_ref="29a090da6144ea6b6040ab61fd57985590e6975c"
       - model="vn13p8-am"
       - casim_ref="um13.8"
-      - jules_ref="AM3-dev"
+      - jules_ref="2026.08.002"
       - shumlib_ref="2026.07.0"
       - socrates_ref="um13.8"
       - ukca_ref="AM3-2026.08.000"
@@ -80,7 +80,7 @@ spack:
     # Other Dependencies
     gcom:
       require:
-      - '@git.95b362c248802228145929ac7767b82c44f96e1c=8.4'
+      - '@8.4.1'
       - fflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
       - cflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
       - cxxflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
@@ -141,5 +141,5 @@ spack:
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
-      commit:  c95819d8404c669d046fd3f1ffd91bb26106074a
+      commit: c95819d8404c669d046fd3f1ffd91bb26106074a
       destination: $env/package-repos/access-spack-packages
