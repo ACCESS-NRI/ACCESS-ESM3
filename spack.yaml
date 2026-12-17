@@ -47,7 +47,7 @@ spack:
       - fflags="-march=sapphirerapids -mtune=sapphirerapids"
     access-cice:
       require:
-      - '@git.a37dc9160d2946e5fb0845123f058b997ed37342=stable'
+      - '@git.0c5d4178d597d0b652ca7febeb201cde2f4e1f9c=stable'
       - io_type=PIO
       - fflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
       - cflags="-march=sapphirerapids -mtune=sapphirerapids -unroll"
